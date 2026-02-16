@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: intuitive-mendel-b842a58d7b-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: intuitive-mendel-b842a58d7b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
